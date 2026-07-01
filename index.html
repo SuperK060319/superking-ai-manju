@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SuperKing | AI漫剧入门工作流</title>
+  <meta name="description" content="SuperKing 的 AI漫剧入门实战手册：读剧本、拆人物、建资产库、角色设定卡、场景四宫格与视频提示词。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="film" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">SUPERKING / AI MANJU WORKFLOW</p>
+        <h1>把一份剧本，炼成可迁移的漫剧系统</h1>
+        <p class="hero-sub">我是严匡正，SuperKing。这个页面用《Wind-Chaser Ranch》泳池晚宴作为样本，把 AI 漫剧前期流程拆成可复用的方法：精读剧本、拆解人物、生成资产提示词、制作角色设定卡、场景四宫格与视频提示词公式。</p>
+        <div class="chips">
+          <span>9:16 竖屏短剧</span>
+          <span>即梦 / Seedance 2.0</span>
+          <span>个人系统 · 作品证据</span>
+        </div>
+        <div class="signature">
+          <b>严匡正 / SuperKing</b>
+          <span>机器人工程背景</span>
+          <span>AI工作流 · 内容表达 · 组织成长</span>
+        </div>
+      </div>
+      <aside class="hero-board" aria-label="工作流摘要">
+        <div class="board-row"><span>00</span><b>读三遍剧本</b></div>
+        <div class="board-row"><span>01</span><b>三问拆人物</b></div>
+        <div class="board-row"><span>02</span><b>锁角色资产</b></div>
+        <div class="board-row"><span>03</span><b>写视频镜头</b></div>
+      </aside>
+    </div>
+  </header>
+
+  <nav class="rail" aria-label="页面章节">
+    <a href="#s0">读剧本</a>
+    <a href="#s1">三问人物</a>
+    <a href="#s2">外形细节</a>
+    <a href="#s3">气质定位</a>
+    <a href="#s4">资产库</a>
+    <a href="#s5">设定卡</a>
+    <a href="#s6">四宫格</a>
+    <a href="#s7">视频公式</a>
+    <a href="#s8">心法</a>
+    <a href="#connect">联系</a>
+  </nav>
+
+  <main>
+    <section class="section first" id="s0">
+      <div class="wrap two-col">
+        <div>
+          <p class="eyebrow">STEP 00 / 一切从读剧本开始</p>
+          <h2>先把剧本，亲自读三遍</h2>
+          <p class="lead">不要急着把剧本丢给 AI。漫剧的灵魂在剧本里，AI 只能放大你对剧本的理解程度。你读得越透，提示词越准，后面抽卡率越低。</p>
+        </div>
+        <div class="ritual">
+          <div class="ritual-num">3x</div>
+          <div class="stack">
+            <article>
+              <h3>第一遍 · 通读</h3>
+              <p>不做笔记，只感受故事节奏、冲突和情绪走向。本剧是“西装恶魔 x 农场女孩”的强反差爱情：误吻落水、口对口渡气救人，命运被绑在一起。</p>
+            </article>
+            <article>
+              <h3>第二遍 · 圈人物</h3>
+              <p>把外形、道具、动作、台词全部圈出来，尤其注意人物在不同语言版本里的年龄、职业与场景细节差异。</p>
+            </article>
+            <article>
+              <h3>第三遍 · 朗读</h3>
+              <p>一个字一个字念出声。台词语气、人物情绪、镜头节奏会在朗读时浮出来，这是后续提示词的底层依据。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="s1">
+      <div class="wrap">
+        <p class="eyebrow">STEP 01 / 拆人物第一层</p>
+        <h2>每个人物，回答三个问题</h2>
+        <p class="lead">性格是什么？做了什么？为什么这么做？这三问答清楚，人物就立起来了。</p>
+        <div class="cards three">
+          <article class="card person-card">
+            <div class="person-head"><h3>Ivy Angel</h3><span>女主 · 26</span></div>
+            <dl>
+              <dt>性格</dt><dd>活泼开朗、可爱独立，德州烈日与马背养出的女儿。外柔内韧，能徒手修卡车引擎。</dd>
+              <dt>做了什么</dt><dd>在晚宴上拦截 Colton 为农场请命；误吻落水后为他渡气救命；被拖走仍高喊抗议。</dd>
+              <dt>核心动机</dt><dd>守护母亲的 Wind-Chaser 农场，以及几十户农民世代依靠的生计。</dd>
+            </dl>
+          </article>
+          <article class="card person-card dark">
+            <div class="person-head"><h3>Colton Black</h3><span>男主 · 35</span></div>
+            <dl>
+              <dt>性格</dt><dd>顶级财团独子、商界猎手。冷酷毒舌、内心封闭，眼中只有利润与交换。</dd>
+              <dt>做了什么</dt><dd>下令拆农场建高尔夫；捏 Ivy 下巴逼视、意外坠池；获救后将宣传册扫入水中。</dd>
+              <dt>核心动机</dt><dd>用强硬掌控掩盖恐水创伤。看见 Ivy 的瞬间被触动，却不自知。</dd>
+            </dl>
+          </article>
+          <article class="card person-card">
+            <div class="person-head"><h3>Chloe Green</h3><span>反派 · 28-35</span></div>
+            <dl>
+              <dt>性格</dt><dd>Green 家千金，贪慕虚荣，精致利己，为占有 Colton 不择手段。</dd>
+              <dt>做了什么</dt><dd>在池边第一时间冲来，尖叫呼救，并向众人揭露 Colton 恐水症。</dd>
+              <dt>核心动机</dt><dd>长年暗恋得不到回应。她的关心更像表演，恶行多来自拙劣模仿与冲动。</dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint" id="s2">
+      <div class="wrap">
+        <p class="eyebrow">STEP 02 / 拆人物第二层</p>
+        <h2>列出所有外形细节</h2>
+        <p class="lead">把剧本里关于角色的每一句文字描述都抠出来。年龄、身高、穿着、道具、五官、动作，都是后面写出图提示词的原料。</p>
+        <div class="cards three compact">
+          <article class="card">
+            <h3>Ivy Angel</h3>
+            <ul class="detail-list">
+              <li><b>年龄</b>26 岁</li>
+              <li><b>职业</b>农场女儿，晚宴服务员制服 + 工牌</li>
+              <li><b>日常装</b>磨损牛仔靴、露脐短背心、格子衬衫</li>
+              <li><b>气质</b>阳光、利落、有韧劲</li>
+              <li><b>道具</b>挂脖工牌、农场宣传册</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Colton Black</h3>
+            <ul class="detail-list">
+              <li><b>年龄</b>35 岁，剧本场景标 30</li>
+              <li><b>外形</b>剪裁考究的三件套西装，扑克脸</li>
+              <li><b>五官</b>高挺鼻梁、冰冷锐利眼神、侧脸利落</li>
+              <li><b>气质</b>顶级精英，西装里的撒旦</li>
+              <li><b>动作</b>捏下巴逼视、扫落册子、下令驱逐</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Chloe Green</h3>
+            <ul class="detail-list">
+              <li><b>年龄</b>28-35 岁</li>
+              <li><b>发型</b>利落短发</li>
+              <li><b>穿着</b>性感吊带或性感衣服</li>
+              <li><b>妆容</b>最精致的浓妆</li>
+              <li><b>动作</b>冲到池边、尖叫呼救、揭秘</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="s3">
+      <div class="wrap">
+        <p class="eyebrow">STEP 03 / 拆人物第三层</p>
+        <h2>确定气质定位</h2>
+        <div class="tone-grid">
+          <article>
+            <span>好人 / 绝对主角</span>
+            <h3>Ivy</h3>
+            <p>温暖、明亮、充满生命力。她是全片的情绪锚点和观众代入对象。</p>
+          </article>
+          <article>
+            <span>灰度人物 / 男主</span>
+            <h3>Colton</h3>
+            <p>冷峻、克制、暗涌。表面反派，内里有创伤，是先抑后扬的弧光主角。</p>
+          </article>
+          <article>
+            <span>坏人 / 反派</span>
+            <h3>Chloe</h3>
+            <p>张扬、浮夸、尖锐。她是制造冲突与笑点的功能性反派。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint" id="s4">
+      <div class="wrap">
+        <p class="eyebrow">STEP 04 / 生成资产库</p>
+        <h2>罗列资产，写出图提示词</h2>
+        <div class="cards two">
+          <article class="card">
+            <h3>人物出图硬规范</h3>
+            <ul class="check-list">
+              <li>现代动漫风格</li>
+              <li>全身正面，纯白底</li>
+              <li>面无表情，双手自然下垂</li>
+              <li>鞋子踩在地面，手里不拿东西</li>
+              <li>画面只有一个人，主次有别</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>本剧资产清单</h3>
+            <p><b>人物：</b>Ivy、Colton、Chloe、年轻 Colton、宾客群演</p>
+            <p><b>场景：</b>夜间泳池晚宴、水下泳池</p>
+            <p><b>道具：</b>农场宣传册、挂脖工牌、三件套西装、香槟杯</p>
+          </article>
+        </div>
+
+        <div class="prompt-list">
+          <article class="prompt">
+            <button type="button">复制</button>
+            <h3>主要人物 · Ivy</h3>
+            <p>现代动漫风格，全身正面立绘，纯白色背景，画面中只有一个人。一位26岁的德州农场女孩，阳光健康的小麦色肌肤，明亮坚定的眼神，自然蓬松的浅棕色长发，五官清秀有英气。身穿磨损做旧的牛仔靴、露脐格子衬衫搭配短背心、修身牛仔裤，整体利落耐磨。面无表情，双手自然下垂，鞋子踩在地面，手里不拿任何东西。柔和均匀棚拍布光，高清，8K细节。</p>
+          </article>
+          <article class="prompt">
+            <button type="button">复制</button>
+            <h3>主要人物 · Colton</h3>
+            <p>现代动漫风格，全身正面立绘，纯白色背景，画面中只有一个人。一位35岁的欧美顶级精英男性，高挑挺拔，高挺鼻梁，冰冷锐利的眼神，深色短发利落整洁，气场强势。身穿剪裁考究的深色三件套西装、白衬衫、领带，皮鞋锃亮。面无表情，双手自然下垂，鞋子踩在地面，手里不拿任何东西。柔和均匀棚拍布光，高清，8K细节。</p>
+          </article>
+          <article class="prompt">
+            <button type="button">复制</button>
+            <h3>主要人物 · Chloe</h3>
+            <p>现代动漫风格，全身正面立绘，纯白色背景，画面中只有一个人。一位约30岁的欧美名媛千金，利落短发，精致浓妆，妩媚张扬的气质。身穿性感吊带连衣裙，高跟鞋，配饰精致。面无表情，双手自然下垂，鞋子踩在地面，手里不拿任何东西。柔和均匀棚拍布光，高清，8K细节。</p>
+          </article>
+          <article class="prompt">
+            <button type="button">复制</button>
+            <h3>道具 · 农场宣传册</h3>
+            <p>一本美国农场宣传册，全景展示，物体完整入画，纯白色背景。封面风格朴素自然，带有农场、草地、谷仓和田野视觉元素，但不要出现可读文字。无人物、无水印、高清棚拍。</p>
+          </article>
+        </div>
+
+        <div class="gallery">
+          <figure><img src="assets/examples/tuning-fork.jpg" alt="音叉道具白底全景"><figcaption>音叉道具</figcaption></figure>
+          <figure><img src="assets/examples/violin.jpg" alt="小提琴道具白底全景"><figcaption>小提琴道具</figcaption></figure>
+          <figure><img src="assets/examples/glasses.jpg" alt="眼镜道具白底全景"><figcaption>眼镜道具</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="s5">
+      <div class="wrap">
+        <p class="eyebrow">STEP 05 / 锁定一致性</p>
+        <h2>21:9 超宽角色完整设定卡</h2>
+        <p class="lead">单张立绘容易换脸。更稳的方式是出一张 21:9 超宽横版设定卡，把面部特写、三视图、九宫格表情一次性锁死。</p>
+        <div class="setting-board">
+          <div><span>左区 25%</span><b>面部正面高清特写</b><small>头部到胸部，头顶完整不裁切</small></div>
+          <div><span>中区 45%</span><b>全身三视图</b><small>正面 / 侧面 / 背面，头顶脚底对齐</small></div>
+          <div><span>右区 30%</span><b>3x3 表情网格</b><small>左右转头、低头抬头、开心生气难过</small></div>
+        </div>
+        <article class="prompt wide">
+          <button type="button">复制</button>
+          <h3>21:9 角色设定卡 · 通用模板</h3>
+          <p>专业角色设定，21:9超宽横版角色完整设定卡，纯白干净棚拍背景。以人物描述为唯一身份锚点：【填写脸型轮廓、眼型、眉形、鼻梁与鼻翼、嘴唇厚薄、年龄气质、发型结构、服装配饰鞋履】，以上特征必须严格一致。只允许同一个角色，禁止换脸、禁止五官漂移、禁止发型简化。左区为面部正面超高清特写，中区为全身正面、侧面、背面三视图，右区为3x3表情肖像网格。三区统一光影色彩，柔光棚拍布光，高清，8K。</p>
+        </article>
+        <div class="gallery cards-gallery">
+          <figure><img src="assets/examples/character-boy.png" alt="少年角色设定卡"><figcaption>少年设定卡</figcaption></figure>
+          <figure><img src="assets/examples/character-woman.jpg" alt="中年女性角色设定卡"><figcaption>中年女性设定卡</figcaption></figure>
+          <figure><img src="assets/examples/character-girl-braids.png" alt="女孩双辫角色设定卡"><figcaption>女孩双辫设定卡</figcaption></figure>
+          <figure><img src="assets/examples/character-boy-blue.png" alt="少年蓝T角色设定卡"><figcaption>少年蓝T设定卡</figcaption></figure>
+          <figure><img src="assets/examples/character-elder.jpg" alt="中老年男性角色设定卡"><figcaption>中老年男性设定卡</figcaption></figure>
+          <figure><img src="assets/examples/character-schoolgirl.png" alt="女孩校服角色设定卡"><figcaption>女孩校服设定卡</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint" id="s6">
+      <div class="wrap">
+        <p class="eyebrow">STEP 06 / 锁定场景</p>
+        <h2>场景四宫格，同一地点四视角</h2>
+        <p class="lead">场景也要一次锁四个角度，保证建筑结构、灯光、环境细节一致。核心要求：画面中不得出现任何人。</p>
+        <div class="quad">
+          <div><span>左上</span>正面视角，面向主入口</div>
+          <div><span>右上</span>左侧视角</div>
+          <div><span>左下</span>正后方平视</div>
+          <div><span>右下</span>45度俯视等距</div>
+        </div>
+        <div class="prompt-list">
+          <article class="prompt">
+            <button type="button">复制</button>
+            <h3>场景 · 夜间泳池晚宴</h3>
+            <p>四宫格布局，同一地点的四个不同角度：左上正面视角面向主入口，右上左侧视角，左下正后方平视，右下45度俯视等距视角。场景为夜晚奢华户外泳池晚宴，发光泳池、香槟桌、暖色串灯、精致花艺与露台。四个面板保持建筑结构、灯光效果和环境细节的一致性。画面中不得出现任何人、角色、人类、人形、剪影或人影。干净的建筑可视化风格，高度细节，8K画质，专业概念艺术。</p>
+          </article>
+          <article class="prompt">
+            <button type="button">复制</button>
+            <h3>场景 · 水下泳池</h3>
+            <p>四宫格布局，同一地点的四个不同角度。场景为泳池水下空间，幽蓝水体，光线自水面折射而下形成光柱，气泡上浮，氛围压抑神秘。四个面板保持结构、灯光与环境细节的一致性。画面中不得出现任何人、角色、人类、人形、剪影或人影。干净可视化风格，高度细节，8K画质，专业概念艺术。</p>
+          </article>
+        </div>
+        <div class="gallery scene-gallery">
+          <figure><img src="assets/examples/scene-lobby.png" alt="大堂场景四宫格"><figcaption>比赛大堂</figcaption></figure>
+          <figure><img src="assets/examples/scene-hallway.png" alt="走廊场景四宫格"><figcaption>教学楼走廊</figcaption></figure>
+          <figure><img src="assets/examples/scene-violin-shop.jpg" alt="修琴铺场景四宫格"><figcaption>修琴铺</figcaption></figure>
+          <figure><img src="assets/examples/scene-music-room.jpg" alt="琴房场景四宫格"><figcaption>琴房</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="s7">
+      <div class="wrap">
+        <p class="eyebrow">STEP 07 / 让画面动起来</p>
+        <h2>视频提示词万能公式</h2>
+        <div class="formula" aria-label="视频提示词公式">
+          <span>风格</span><b>+</b><span>景别</span><b>+</b><span>镜头</span><b>+</b><span>运动</span><b>+</b><span>主体</span><b>+</b><span>动作</span><b>+</b><span>场景</span><b>+</b><span>台词</span><b>+</b><span>情绪</span><b>+</b><span>光线</span>
+        </div>
+        <article class="prompt wide">
+          <button type="button">复制</button>
+          <h3>分镜示例 · 第1场拦截镜头</h3>
+          <p>写实电影感，中近景，肩扛微晃手持镜头，缓慢推近。Colton（35岁，深色三件套西装，扑克脸，高挺鼻梁，冰冷眼神）侧头回望，单手捏住Ivy的下巴强行抬起她的脸。夜晚奢华泳池晚宴，暖色串灯虚化作背景光斑。台词：「看着我！」情绪：压迫、强势、暗藏一瞬怔愣。冷暖对比布光，面部高光锐利。</p>
+        </article>
+        <div class="cards two compact">
+          <article class="card">
+            <h3>景别速查</h3>
+            <ul class="detail-list">
+              <li><b>远景</b>交代环境，建立空间</li>
+              <li><b>全景</b>人物全身与关系</li>
+              <li><b>中景</b>对话和动作主力景别</li>
+              <li><b>近景</b>情绪与神态</li>
+              <li><b>特写</b>眼神、嘴唇、手部强情绪</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>镜头运动速查</h3>
+            <ul class="detail-list">
+              <li><b>推</b>逼近主体，强化情绪</li>
+              <li><b>拉</b>拉开，交代关系或反转</li>
+              <li><b>摇</b>同一机位转视角</li>
+              <li><b>移/跟</b>跟随人物移动</li>
+              <li><b>环绕</b>高光时刻的戏剧感</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint" id="s8">
+      <div class="wrap">
+        <p class="eyebrow">STEP 08 / 进阶与心法</p>
+        <h2>官方文档与抽卡心法</h2>
+        <div class="cards two">
+          <article class="card">
+            <h3>官方创作指南</h3>
+            <p>Seedance 2.0 文档</p>
+            <a class="text-link" href="https://bytedance.larkoffice.com/wiki/Rx8pwmbXjirkvukCnCQcAtH1nSd" target="_blank" rel="noreferrer">bytedance.larkoffice.com/wiki/Rx8pwmbXjirkvukCnCQcAtH1nSd</a>
+            <p>即梦视频模型创作指南</p>
+            <a class="text-link" href="https://bytedance.larkoffice.com/wiki/G3Bpw0KILiPC66kcGpccEBl4n7k" target="_blank" rel="noreferrer">bytedance.larkoffice.com/wiki/G3Bpw0KILiPC66kcGpccEBl4n7k</a>
+          </article>
+          <article class="card">
+            <h3>降低抽卡率四原则</h3>
+            <ul class="check-list">
+              <li><b>身份锚点唯一：</b>用设定卡锁脸</li>
+              <li><b>主次分明：</b>主角描述细，配角从简</li>
+              <li><b>约束写满：</b>把不要的也写清楚</li>
+              <li><b>朗读校验：</b>每条提示词念出声</li>
+            </ul>
+          </article>
+        </div>
+        <div class="flow">
+          <span>读3遍剧本</span><span>三问拆人物</span><span>列外形细节</span><span>定气质</span><span>资产库出图</span><span>21:9设定卡</span><span>场景四宫格</span><span>视频公式</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="connect" id="connect">
+      <div class="wrap connect-grid">
+        <div>
+          <p class="eyebrow">CONNECT / 了解更多</p>
+          <h2>找到我</h2>
+          <p class="lead">如果这份手册对你有帮助，欢迎进入我的个人页，继续看我的系统结构、作品证据和联系方式。</p>
+          <div class="author-card">
+            <b>严匡正 · SuperKing</b>
+            <span>机器人工程背景 · 微信名：SuperKing · Guangdong Zhongshan</span>
+            <small>把 AI 工作流、内容表达、组织成长和真实反馈，沉淀成长期可更新的个人作品系统。</small>
+            <a class="profile-link" href="https://superk060319.github.io/superking/" target="_blank" rel="noreferrer">打开 SuperKing 个人页</a>
+          </div>
+        </div>
+        <figure class="qr-card">
+          <img src="assets/superking-qr.png" alt="SuperKing 个人页二维码">
+          <figcaption>扫码进入 SuperKing 个人页</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <b>SuperKing · AI 漫剧入门工作流</b>
+        <span>样本剧本：《Wind-Chaser Ranch》泳池晚宴</span>
+      </div>
+      <a href="#top">回到顶部</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button type="button" class="lightbox-close" aria-label="关闭">×</button>
+    <img src="" alt="">
+    <p></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
